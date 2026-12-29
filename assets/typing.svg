@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="42" viewBox="0 0 520 42">
+<title>Building backends and AI agents</title>
+<style>
+text{font:600 19px Consolas,monospace;fill:#5ef2d6}
+@media(prefers-color-scheme:light){text{fill:#006c72}}
+.msg{display:none}
+@media(prefers-reduced-motion:no-preference){
+.static{display:none}.msg{display:block;opacity:0;animation:show 25s linear infinite}
+@keyframes show{0%,18%{opacity:1}19%,100%{opacity:0}}
+@keyframes type{0%{transform:scaleX(0)}9%,100%{transform:scaleX(1)}}
+}
+</style><text class="static" x="260" y="28" text-anchor="middle">&gt; Building backends and AI agents.</text>
+<g class="msg" style="animation-delay:0s" transform="translate(98.5 0)">
+<clipPath id="c0"><rect width="301.0" height="42" style="animation:type 25s steps(26) 0s infinite"/></clipPath>
+<text y="28">&gt;</text><g transform="translate(24 0)"><text y="28" clip-path="url(#c0)" textLength="299.0" lengthAdjust="spacingAndGlyphs">initializing aryan.cpp ...</text></g></g>
+<g class="msg" style="animation-delay:5s" transform="translate(64.0 0)">
+<clipPath id="c1"><rect width="370.0" height="42" style="animation:type 25s steps(32) 5s infinite"/></clipPath>
+<text y="28">&gt;</text><g transform="translate(24 0)"><text y="28" clip-path="url(#c1)" textLength="368.0" lengthAdjust="spacingAndGlyphs">Building backends and AI agents.</text></g></g>
+<g class="msg" style="animation-delay:10s" transform="translate(69.75 0)">
+<clipPath id="c2"><rect width="358.5" height="42" style="animation:type 25s steps(31) 10s infinite"/></clipPath>
+<text y="28">&gt;</text><g transform="translate(24 0)"><text y="28" clip-path="url(#c2)" textLength="356.5" lengthAdjust="spacingAndGlyphs">Tracing a token through an LLM.</text></g></g>
+<g class="msg" style="animation-delay:15s" transform="translate(41.0 0)">
+<clipPath id="c3"><rect width="416.0" height="42" style="animation:type 25s steps(36) 15s infinite"/></clipPath>
+<text y="28">&gt;</text><g transform="translate(24 0)"><text y="28" clip-path="url(#c3)" textLength="414.0" lengthAdjust="spacingAndGlyphs">I built a database out of curiosity.</text></g></g>
+<g class="msg" style="animation-delay:20s" transform="translate(35.25 0)">
+<clipPath id="c4"><rect width="427.5" height="42" style="animation:type 25s steps(37) 20s infinite"/></clipPath>
+<text y="28">&gt;</text><g transform="translate(24 0)"><text y="28" clip-path="url(#c4)" textLength="425.5" lengthAdjust="spacingAndGlyphs">Probably watching football right now.</text></g></g>
+</svg>

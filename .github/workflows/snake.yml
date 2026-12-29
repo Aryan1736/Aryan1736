@@ -1,0 +1,45 @@
+name: Refresh profile artwork
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 4 * * *'
+
+permissions:
+  contents: write
+concurrency: profile-artwork
+
+jobs:
+  refresh:
+    if: github.repository == 'Aryan1736/Aryan1736' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read the generator from the triggering commit
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+          sparse-checkout: .github
+      - name: Generate public activity images
+        run: python3 .github/activity.py "$RUNNER_TEMP/art"
+      - name: Update only the output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          git init --initial-branch=output publication
+          cd publication
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git config credential.helper '!gh auth git-credential'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [[ -n "$(git ls-remote --heads origin refs/heads/output)" ]]; then
+            git fetch --depth=1 origin refs/heads/output
+            git reset --hard FETCH_HEAD
+          fi
+          cp ../art/{stats,languages,snake,snake-dark}.svg .
+          git add -- stats.svg languages.svg snake.svg snake-dark.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh public profile images'
+            git push origin HEAD:refs/heads/output
+          fi

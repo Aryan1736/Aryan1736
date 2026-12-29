@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="100" viewBox="0 0 900 100">
+<title>return 0;</title>
+<style>@media(prefers-reduced-motion:no-preference){.swell{animation:rise 9s ease-in-out infinite alternate}@keyframes rise{to{transform:translateY(-9px)}}}</style>
+<defs><linearGradient id="o"><stop stop-color="#071324"/><stop offset=".6" stop-color="#185499"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<path class="swell" fill="url(#o)" opacity=".35" d="M0 37Q125 96 350 40T700 43Q840 77 900 14V115H0Z"/>
+<path fill="url(#o)" d="M0 14C205 111 286 3 523 47S776 2 900 25V115H0Z"/>
+<path class="swell" style="animation-delay:-6s" stroke="#5ef2d6" opacity=".75" fill="none" d="M0 32C175 116 286 5 520 53S776 10 900 35"/>
+<path fill="#071324" opacity=".77" d="M0 52C265 4 403 129 654 61Q831 10 900 65V115H0Z"/>
+<text x="32" y="82" font-size="19" font-family="monospace" fill="#5ef2d6">return 0;</text></svg>
