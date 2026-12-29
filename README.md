@@ -34,10 +34,10 @@ struct Aryan {
 
 ## <img src="./assets/headings/graph.svg" width="22" alt=""> Things I've built
 
-<a href="https://github.com/Aryan1736/Twiggy-Genie"><picture>
+<p><a href="https://github.com/Aryan1736/Twiggy-Genie"><picture>
   <source media="(max-width: 600px)" srcset="./assets/Twiggy-Genie-sm.svg">
   <img src="./assets/Twiggy-Genie.svg" width="100%" alt="Twiggy Genie · TypeScript · MCP · PostgreSQL · View repository">
-</picture></a>
+</picture></a></p>
 
 **What if the group chat could order dinner?**<br>
 Genie builds a shared cart through MCP tools. The backend checks dietary rules and budgets, then asks for approval before placing a simulated order. [Try Genie ↗](https://twiggy-genie.0w7datzr76g66.ap-southeast-2.cs.amazonlightsail.com/)
@@ -65,10 +65,10 @@ flowchart TD
 
 </details>
 
-<a href="https://github.com/Aryan1736/SatGuard"><picture>
+<p><a href="https://github.com/Aryan1736/SatGuard"><picture>
   <source media="(max-width: 600px)" srcset="./assets/SatGuard-sm.svg">
   <img src="./assets/SatGuard.svg" width="100%" alt="SatGuard · Python · PyTorch · FastAPI · View repository">
-</picture></a>
+</picture></a></p>
 
 **Is that spike normal for this spacecraft?**<br>
 SatGuard replays recorded NASA telemetry and flags unusual stretches of data. A React dashboard lets you compare the model’s scores with the original signal.
@@ -95,10 +95,10 @@ flowchart TD
 
 </details>
 
-<a href="https://github.com/Aryan1736/VectorDB"><picture>
+<p><a href="https://github.com/Aryan1736/VectorDB"><picture>
   <source media="(max-width: 600px)" srcset="./assets/VectorDB-sm.svg">
   <img src="./assets/VectorDB.svg" width="100%" alt="VectorDB · C++17 · HNSW · Ollama · View repository">
-</picture></a>
+</picture></a></p>
 
 **How many vectors can you skip and still find your nearest neighbors?**<br>
 I built a vector database from scratch in C++ to compare HNSW and KD-tree search with a full scan. Locally, Ollama can answer questions using the retrieved passages. [Try VectorLab ↗](https://vectorlab-demo.onrender.com/)
