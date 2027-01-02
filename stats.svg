@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 188" width="410" height="188"><title>Public GitHub activity</title>
 <rect x=".5" y=".5" width="409" height="187" rx="13" fill="#0b1a2e" stroke="#294562"/><text x="21" y="31" text-anchor="start" fill="#5ef2d6" font-family="Consolas,monospace" font-size="16">GITHUB  /  OVERVIEW</text>
-<text x="21" y="170" text-anchor="start" fill="#a9c1d9" font-family="Arial,sans-serif" font-size="14">Non-fork repos · 365 days through 2027-01-01</text>
-<polyline points="268,37 279,37 290,37 301,37 312,37 323,37 334,34 345,25 356,28 367,34 378,19 389,31" fill="none" stroke="#58a6ff" stroke-width="2"><title>Active days per week, last 12 weeks</title></polyline><text x="68" y="98" text-anchor="middle" fill="#f0f6fc" font-family="Consolas,monospace" font-size="34">16</text>
+<text x="21" y="170" text-anchor="start" fill="#a9c1d9" font-family="Arial,sans-serif" font-size="14">Non-fork repos · 365 days through 2027-01-02</text>
+<polyline points="268,37 279,37 290,37 301,37 312,37 323,37 334,34 345,25 356,28 367,34 378,16 389,34" fill="none" stroke="#58a6ff" stroke-width="2"><title>Active days per week, last 12 weeks</title></polyline><text x="68" y="98" text-anchor="middle" fill="#f0f6fc" font-family="Consolas,monospace" font-size="34">16</text>
 <text x="68" y="125" text-anchor="middle" fill="#b8d5ef" font-family="Arial,sans-serif" font-size="16">Public repos</text>
 <path d="M137 66v62" stroke="#274664"/><text x="205" y="98" text-anchor="middle" fill="#f0f6fc" font-family="Consolas,monospace" font-size="34">467</text>
 <text x="205" y="125" text-anchor="middle" fill="#b8d5ef" font-family="Arial,sans-serif" font-size="16">Contributions</text>
